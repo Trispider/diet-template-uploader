@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "nutrients-diet-app"
+  },
+  "targets": {
+    "nutrients-diet-app": {
+      "hosting": {
+        "dietuploader": [
+          "dietuploader"
+        ]
+      }
+    }
+  }
+}
